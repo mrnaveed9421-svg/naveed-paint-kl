@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://naveedpaint.com/sitemap.xml
