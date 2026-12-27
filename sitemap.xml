@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://naveedpaint.com/</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://naveedpaint.com/privacy.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
+  <url><loc>https://naveedpaint.com/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://naveedpaint.com/privacy.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://naveedpaint.com/interior-painting.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://naveedpaint.com/exterior-painting.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://naveedpaint.com/commercial-painting.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://naveedpaint.com/roof-painting.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://naveedpaint.com/epoxy-flooring.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
